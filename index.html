@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jandona · Lofty</title>
+<meta name="description" content="Area soci di Jandona: scadenze, spese, documenti e bordo.">
+<meta property="og:title" content="Jandona · area soci Lofty">
+<meta property="og:description" content="Scadenze, spese, documenti e bordo, aggiornati in tempo reale.">
+<meta property="og:image" content="https://mongoeo69.github.io/Jandona/og.png">
+<meta property="og:url" content="https://mongoeo69.github.io/Jandona/">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jandona">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#16213A">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Jost:wght@400;500&display=swap">
+<style>
+html,body{height:100%;margin:0}
+body{background:#16213A;color:#F7F3EA;font-family:Jost,Arial,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px max(20px,env(safe-area-inset-left)) 24px max(20px,env(safe-area-inset-right));box-sizing:border-box}
+main{max-width:360px;display:flex;flex-direction:column;align-items:center;gap:18px}
+.badge{width:120px;height:120px;border-radius:50%;background:#FFFDF8;display:grid;place-items:center}
+.badge img{width:104px;height:104px}
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#D9BC7A}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:44px;margin:0;line-height:1}
+.tag{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:18px;color:#E6DCC4;margin:0}
+a.btn{display:inline-block;background:#D9BC7A;color:#16213A;text-decoration:none;padding:14px 28px;border-radius:999px;font-weight:500;letter-spacing:.04em}
+.how{font-size:13px;color:#C9C4B8;line-height:1.5;border-top:1px solid rgba(217,188,122,.35);padding-top:14px}
+.how b{color:#F7F3EA;font-weight:500}
+</style>
+</head>
+<body>
+<main>
+  <div class="badge"><img src="icon-192.png" alt="Lofty Venice"></div>
+  <div class="eyebrow">Lofty Venice Events · area soci</div>
+  <h1>Jandona</h1>
+  <p class="tag">Eleganza veneziana d'altri tempi, sotto il segno di una stella ✦</p>
+  <a class="btn" id="go" href="https://claude.ai/artifact/XhTVovphJmU4gBwE6rTudb">Apri l'app</a>
+  <div class="how" id="how">
+    <b>iPhone:</b> tocca Condividi e poi "Aggiungi alla schermata Home".<br>
+    <b>Android:</b> menu ⋮ e poi "Aggiungi a schermata Home".<br>
+    Serve l'invito di Federico e un account Claude.
+  </div>
+</main>
+<script>
+var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+if (standalone) { document.getElementById('how').hidden = true; location.replace(document.getElementById('go').href); }
+</script>
+</body>
+</html>
